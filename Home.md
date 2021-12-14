@@ -45,7 +45,7 @@ After the specimen is sequenced, the sequencing lab should send the sequence dat
 _All organizations must complete this step. The party that sends the summary data will depend on your answer to Question 2 above. The format of the transaction will depend on your answer to Question 3 above._
 
 * Send viral variant summary data to N3C, along with the patient’s assigned N3C Pseudo ID, to the N3C Data Enclave. 
-    * Refer to the Viral Variant Summary Spec example for the data spec.
+    * Refer to the [Viral Variant Summary Spec example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/07b5703da0dc35601c0462c53f8d964b081f42fc/Viral%20Variant%20OMOP%20Mapping%20Specification_09DEC2021%20(1).xlsx) for the data spec.
 * Sending party: 
     * If your organization is sending the summary data to N3C (Question 2, Answer A), use the crosswalk created in Step 2 to associate the Local ID with the correct N3C Pseudo ID. 
     * If your sequencing lab is sending the summary data to N3C (Question 2, Answer B), the lab should use the crosswalk you sent in Step 2 with the specimen to associate the summary data with the correct N3C Pseudo ID.  
@@ -65,7 +65,7 @@ After submitting the sequence to NCBI, NCBI will generate a public Accession ID 
 | 503928499  | U12345  | 89813356  |
 
 
-* Create a metadata file, saved as a .csv file, for the crosswalk according to these specifications. Refer to the Metadata example for a sample .csv file. 
+* Create a metadata file, saved as a .csv file, for the crosswalk according to these specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/07b5703da0dc35601c0462c53f8d964b081f42fc/Viral%20Variant%20Metadata_Example%20Only.xlsx) for a sample .csv file. 
 
 
 | Column name  | Description | Example |
