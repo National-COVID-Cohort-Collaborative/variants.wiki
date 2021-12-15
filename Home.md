@@ -25,7 +25,7 @@ Depending on your sequencing process, you will use a different process to implem
 ### Step 2. Generate tokens for tested patients and send to the LHB
 _If your organization is sending viral variant data only for patients in your N3C COVID cohort (Question 1, Answer B), you should have already generated tokens and sent them to the LHB as part of your N3C PPRL participation._
 
-* Follow the steps in **Part 1 of the Datavant / Regenstrief Site Engagement Packet** to generate Datavant tokens for tested patients who are not in the N3C COVID cohort. Assign an N3C Pseudo ID to these patients as normal. The Site Engagement Packet can be viewed at [datavant.com/n3c](datavant.com/n3c). If you don't have access and require it, contact [n3csupport@datavant.com](mailto:n3csupport@datavant.com). 
+* Follow the steps in **Part 1 of the Datavant / Regenstrief Site Engagement Packet** to generate Datavant tokens for tested patients who are not in the N3C COVID cohort. Assign an N3C Pseudo ID to these patients as normal. The Site Engagement Packet can be viewed at [datavant.com/n3c](https://datavant.com/n3c). If you don't have access and require it, contact [n3csupport@datavant.com](mailto:n3csupport@datavant.com). 
 * Follow the steps in **Part 2 of the Datavant / Regenstrief Site Engagement Packet** to send the tokens to the Linkage Honest Broker. 
 
 ### Step 3. Send biospecimens to lab for sequencing
@@ -97,7 +97,7 @@ For example:
         * Description: METADATA
         * Date format: YYYYMMDD
         * Example file name: UNC_N3C_20210401_METADATA.csv
-* Send the .zip file to the Linkage Honest Broker following the steps in **Part 2 of the Datavant / Regenstrief Site Engagement Packet** to send the tokens to the Linkage Honest Broker. The Site Engagement Packet can be viewed at [datavant.com/n3c](datavant.com/n3c). If you don't have access and require it, contact [n3csupport@datavant.com](mailto:n3csupport@datavant.com). 
+* Send the .zip file to the Linkage Honest Broker following the steps in **Part 2 of the Datavant / Regenstrief Site Engagement Packet** to send the tokens to the Linkage Honest Broker. The Site Engagement Packet can be viewed at [datavant.com/n3c](https://datavant.com/n3c). If you don't have access and require it, contact [n3csupport@datavant.com](mailto:n3csupport@datavant.com). 
 
 
 
