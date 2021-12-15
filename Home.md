@@ -39,7 +39,7 @@ Your sequencing lab should produce both a summary data output and a complete seq
 ### Step 4. Send sequence data to NCBI
 _All organizations must complete this step._
 
-After the specimen is sequenced, the sequencing lab should send the sequence data to the NCBI Repository along with the Local ID for the specimen. 
+After the specimen is sequenced, the sequencing lab should [send the sequence data to the NCBI Repository](https://submit.ncbi.nlm.nih.gov/) along with the Local ID for the specimen. 
 
 ### Step 5. Send viral variant summary data to the N3C Data Enclave 
 _All organizations must complete this step. The party that sends the summary data will depend on your answer to Question 2 above. The format of the transaction will depend on your answer to Question 3 above._
