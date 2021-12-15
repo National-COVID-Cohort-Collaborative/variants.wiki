@@ -58,14 +58,16 @@ _All organizations must complete this step._
 
 After submitting the sequence to NCBI, NCBI will generate a public Accession ID for each sequence. They will send back a crosswalk between the Local ID submitted with the sequence and the public Accession ID. The party that receives this crosswalk (e.g., the health system or the sequencing lab) depends on your account settings with NCBI. 
 
-* Use the crosswalk between the Local ID and the Accession ID that NCBI sends back, along with the crosswalk between the Local ID and N3C Pseudo ID created in Step 2, to create a crosswalk between the Local ID, the Accession ID, and the N3C Pseudo ID. For example: 
+* Use the crosswalk between the Local ID and the Accession ID that NCBI sends back, along with the crosswalk between the Local ID and N3C Pseudo ID created in Step 2, to create a crosswalk between the Local ID, the Accession ID, and the N3C Pseudo ID. Refer to the [Crosswalk example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_CROSSWALK.csv) for a sample .csv file.
+
+For example: 
 
 | Local ID  | Accession ID | N3C Pseudo ID |
 | ------------- | ------------- | ------------- |
 | 503928499  | U12345  | 89813356  |
 
 
-* Create a metadata file, saved as a .csv file, for the crosswalk according to these specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/07b5703da0dc35601c0462c53f8d964b081f42fc/Viral%20Variant%20Metadata_Example%20Only.xlsx) for a sample .csv file. 
+* Create a metadata file, saved as a .csv file, for the crosswalk according to these specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_METADATA.csv) for a sample .csv file. 
 
 
 | Column name  | Description | Example |
