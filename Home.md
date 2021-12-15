@@ -71,10 +71,10 @@ After submitting the sequence to NCBI, NCBI will generate a public Accession ID 
 | Column name  | Description | Example |
 | ------------- | ------------- | ------------- |
 | Data_ID  | ID of the data at its origin; **for viral variant metadata submission, use the Accession ID returned by NCBI**  | U12345  |
-| Synthetic_ID  | Hashed patient unique identifier; for viral variant metadata submission, leave blank  | N/A – leave blank for viral variant metadata submission  |
-| Synthetic_ID_type  | Type of synthetic hashed ID used; for viral variant metadata submission, leave blank  | N/A – leave blank for viral variant metadata submission  |
-| Data_type  | The type of data associated with the ID; **for viral variant metadata submission, use “Genetic testing”**  | Genetic testing  |
-| Data_class  | The class of data associated with the data; **for viral variant metadata submission, use “Testing”**  | Testing  |
+| Synthetic_ID  | Hashed patient unique identifier; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
+| Synthetic_ID_type  | Type of synthetic hashed ID used; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
+| Data_type  | The type of data associated with the ID; **for viral variant metadata submission, use “Viral variant”**  | Viral variant  |
+| Data_class  | The class of data associated with the data; **for viral variant metadata submission, use “Specimen”**  | Specimen  |
 
 
 * Zip the crosswalk and metadata file together, using the following naming conventions:
