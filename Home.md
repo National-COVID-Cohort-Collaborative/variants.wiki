@@ -21,6 +21,7 @@ You may implement all phases at once, or implement each phase individually over 
 
 
 * **Step 2: Send viral variant summary data to the N3C Data Enclave.**
+    * Place the file in the same SFTP directory that you send your regular N3C EHR payload. 
     * You must include at least the following 4 fields. If you send additional fields, please provide a data dictionary (e.g., column definitions) so the N3C Data Enclave team knows how to map the data correctly. 
 
 | Column name  | Description | Example |
