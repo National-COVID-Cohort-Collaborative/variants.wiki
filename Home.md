@@ -3,7 +3,7 @@ Welcome to the N3C Viral Variants wiki! Follow the steps on this page to partici
 ### Overview
 To augment EHR data within N3C for greater analytic context, your organization may submit viral variant summary data to the N3C Data Enclave, in addition to the regular EHR data you send today. There are three main phases to this process:
 * **Phase 1: Viral variant summary data sent to N3C Data Enclave**: your organization or your sequencing lab will send viral variant summary data to the N3C Data Enclave, either in your existing payload, or as a separate, summary-only payload. 
-* **Phase 2: Viral variant sequence data sent to NCBI Repository**: your sequencing lab will send viral variant sequence data to the NCBI Repository, along with your site’s local specimen ID. 
+* **Phase 2: Viral variant sequence data sent to NCBI Repository**: your sequencing lab will send viral variant sequence data to the NCBI Repository, along with your site’s local ID for the specimen. 
 * **Phase 3: Tokens and crosswalk between Local ID, NCBI Accession ID, and N3C Pseudo ID sent to Linkage Honest Broker**: NCBI will send a crosswalk between your site’s submitted local ID and the NCBI-generated Accession ID back to you. Use this crosswalk and your own crosswalk between the local ID and the N3C Pseudo ID (the patient or person identifier sent to the N3C Data Enclave in your regular EHR payloads) to generate a third crosswalk between the Local ID, NCBI Accession ID, and the N3C Pseudo ID. Send this crosswalk to the Linkage Honest Broker with the required metadata. Additionally, use Datavant to generate de-identified tokens for the viral variant cohort and send them to the Linkage Honest Broker. 
 
 You may implement all phases at once, or implement each phase individually over time. 
@@ -11,7 +11,7 @@ You may implement all phases at once, or implement each phase individually over 
 
 ### Phase 1: Send viral variant summary to the N3C Data Enclave
 
-* **Step 1: Create a crosswalk between your local specimen IDs and the N3C Pseudo IDs.** The N3C Pseudo ID is the person or patient identifier  you send in your regular N3C EHR payloads. For example:
+* **Step 1: Create a crosswalk between your local IDs for the specimen and the N3C Pseudo IDs.** The N3C Pseudo ID is the person or patient identifier  you send in your regular N3C EHR payloads. For example:
 
 | Local_ID  | N3C_Pseudo_ID | 
 | ------------- | ------------- |
@@ -35,8 +35,8 @@ You may implement all phases at once, or implement each phase individually over 
 
 ### Phase 2. Submit sequence data to NCBI
 
-* **Step 1. Submit sequence data to NCBI.** Your sequencing lab should [send the sequence data to the NCBI Repository](https://submit.ncbi.nlm.nih.gov/), along with the local specimen ID for the specimen. This should be the same local specimen ID submitted to N3C in the viral variant summary in Phase 1. 
-* **Step 2. Preserve Local ID and NCBI Accession ID crosswalk received from NCBI.** NCBI will generate an Accession ID for submitted sequences and send back a crosswalk between the Local Specimen ID and the NCBI Accession ID. **Preserve this crosswalk.** It will be used in Phase 3. The party that receives this crosswalk (e.g., the health system or the sequencing lab) depends on your account settings with NCBI. 
+* **Step 1. Submit sequence data to NCBI.** Your sequencing lab should [send the sequence data to the NCBI Repository](https://submit.ncbi.nlm.nih.gov/), along with the local ID for the specimen. This should be the same local ID submitted to N3C in the viral variant summary in Phase 1. 
+* **Step 2. Preserve Local ID and NCBI Accession ID crosswalk received from NCBI.** NCBI will generate an Accession ID for submitted sequences and send back a crosswalk between the Local ID and the NCBI Accession ID. **Preserve this crosswalk.** It will be used in Phase 3. The party that receives this crosswalk (e.g., the health system or the sequencing lab) depends on your account settings with NCBI. 
 
 
 ### Phase 3. Submit tokens and crosswalks to the Linkage Honest Broker (LHB)
@@ -46,7 +46,7 @@ You may implement all phases at once, or implement each phase individually over 
     * If you haven't sent tokens yet, follow the steps in **Parts 1 and 2 of the Datavant / Regenstrief Site Engagement Packet** to generate Datavant tokens and send them to the Linkage Honest Broker. Assign an N3C Pseudo ID to these patients as normal. The Site Engagement Packet can be viewed at [datavant.com/n3c](https://datavant.com/n3c). If you don't have access and require it, contact [n3csupport@datavant.com](mailto:n3csupport@datavant.com). 
 
 * **Step 2. Create crosswalk and metadata file to send to the Linkage Honest Broker.** 
-    * Use the crosswalk between the Local ID and the Accession ID that NCBI sent back and you preserved (Phase 2, Step 2), along with the crosswalk between the Local ID and N3C Pseudo ID created (Phase 1, Step 1), to create a crosswalk between the Local Specimen ID, the Accession ID, and the N3C Pseudo ID. Refer to the [Crosswalk example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_CROSSWALK.csv) for a sample .csv file.
+    * Use the crosswalk between the Local ID and the Accession ID that NCBI sent back and you preserved (Phase 2, Step 2), along with the crosswalk between the Local ID and N3C Pseudo ID created (Phase 1, Step 1), to create a crosswalk between the Local ID, the Accession ID, and the N3C Pseudo ID. Refer to the [Crosswalk example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_CROSSWALK.csv) for a sample .csv file.
     * Create a metadata file, saved as a .csv file, for the crosswalk according to the below specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_METADATA.csv) for a sample .csv file. 
 
 Crosswalk example: 
