@@ -20,14 +20,23 @@ You may implement all phases at once, or implement each phase individually over 
 | 148537273  | 63058382  | 
 
 
+If the local ID for the specimen is considered PHI at your organization, you may obfuscate it in a repeatable manner and send that instead. In this instance, create and maintain a crosswalk between the original local ID and the obfuscated ID. For example: 
+
+| Local_ID_Original  | Local_ID_Obfuscated | 
+| ------------- | ------------- |
+| 503928499  | 63948485  | 
+| 528539481  | 23593954  |
+| 148537273  | 92385742  |
+
 * **Step 2: Send viral variant summary data to the N3C Data Enclave.**
     * Place the file in the same SFTP directory that you send your regular N3C EHR payload. 
-    * You may send the summary data as its own separate transaction or as part of your regular N3C EHR payload.
+    * Send the summary data as its own separate transaction, separate from your regular N3C EHR payload. 
+    * Name the file accordingly: **{SiteName}\_ViralVariant\_{Date}.csv**
     * You must include at least the following 4 fields. If you send additional fields, please provide a data dictionary (e.g., column definitions) so the N3C Data Enclave team knows how to map the data correctly. 
 
 | Column name  | Description | Example |
 | ------------- | ------------- | ------------- |
-| Local_ID  | The local ID for the specimen at your organization  | 503928499  |
+| Local_ID  | The local ID for the specimen at your organization. If the original local ID is considered PHI, you may send an obfuscated ID. See Step 1 above.  | 503928499  |
 | N3C_Pseudo_ID  | This is the same person or patient identifier you use for your EHR payloads to N3C  | 89813356  |
 | Date_Collected  | The date the specimen was collected (MM/DD/YYYY)  | 11/04/2021  |
 | Summary  | A free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") **OR** the Pango lineage (e.g., "B.1.1.529")  | B.1.617.2\|21J (Delta)\|USA: Connecticut\|CDCBI-CRSP_2Y5TF7OE6OJLBO74 |
@@ -47,6 +56,7 @@ You may implement all phases at once, or implement each phase individually over 
 
 * **Step 2. Create crosswalk and metadata file to send to the Linkage Honest Broker.** 
     * Use the crosswalk between the Local ID and the Accession ID that NCBI sent back and you preserved (Phase 2, Step 2), along with the crosswalk between the Local ID and N3C Pseudo ID created (Phase 1, Step 1), to create a crosswalk between the Local ID, the Accession ID, and the N3C Pseudo ID. Refer to the [Crosswalk example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_CROSSWALK.csv) for a sample .csv file.
+    * **Note**: If you sent an obfuscated Local ID to the N3C Data Enclave in Phase 1, you should send that same obfuscated Local ID to the Linkage Honest Broker. In that scenario, use the crosswalk between the original Local ID and the obfuscated Local ID (see Phase 1, Step 1) to associate the obfuscated Local ID with the NCBI Accession ID and N3C Pseudo ID. 
     * Create a metadata file, saved as a .csv file, for the crosswalk according to the below specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_METADATA.csv) for a sample .csv file. 
 
 Crosswalk example: 
