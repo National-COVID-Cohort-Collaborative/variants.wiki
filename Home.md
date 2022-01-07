@@ -38,8 +38,8 @@ If the local ID for the specimen is considered PHI at your organization, you may
 | ------------- | ------------- | ------------- |
 | Local_ID  | The local ID for the specimen at your organization. If the original local ID is considered PHI, you may send an obfuscated ID. See Step 1 above.  | 503928499  |
 | N3C_Pseudo_ID  | This is the same person or patient identifier you use for your EHR payloads to N3C  | 89813356  |
-| Date_Collected  | The date the specimen was collected (MM/DD/YYYY)  | 11/04/2021  |
-| Summary  | A free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") **OR** the Pango lineage (e.g., "B.1.1.529")  | B.1.617.2\|21J (Delta)\|USA: Connecticut\|CDCBI-CRSP_2Y5TF7OE6OJLBO74 |
+| Specimen_Collection_Date  | The date the specimen was collected (MM/DD/YYYY)  | 11/04/2021  |
+| Viral_Variant_Summary  | A free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") **OR** the Pango lineage (e.g., "B.1.1.529")  | B.1.617.2\|21J (Delta)\|USA: Connecticut\|CDCBI-CRSP_2Y5TF7OE6OJLBO74 |
 
 
 ### Phase 2. Submit sequence data to NCBI
