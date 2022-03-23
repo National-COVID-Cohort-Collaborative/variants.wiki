@@ -70,6 +70,7 @@ Metadata example:
 | Column name  | Description | Example |
 | ------------- | ------------- | ------------- |
 | Data_ID  | ID of the data at its origin; **for viral variant metadata submission, use the Accession ID returned by NCBI**  | U12345  |
+| Data_ID_type  | ID type of the data at its origin; **for viral variant metadata submission, use "Accession ID"**  | Accession ID  |
 | Synthetic_ID  | Hashed patient unique identifier; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
 | Synthetic_ID_type  | Type of synthetic hashed ID used; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
 | Data_type  | The type of data associated with the ID; **for viral variant metadata submission, use “Viral variant”**  | Viral variant  |
