@@ -28,10 +28,10 @@ If the local specimen ID is considered PHI at your organization, you may obfusca
 | 528539481  | 23593954  |
 | 148537273  | 92385742  |
 
-* **Step 2: Send viral variant summary data to the N3C Data Enclave.**
+* **Step 2: Send viral variant summary data (zipped) to the N3C Data Enclave.**
     * Place the file in the same SFTP directory that you send your regular N3C EHR payload. 
     * Send the summary data as its own separate transaction, separate from your regular N3C EHR payload. 
-    * Name the file accordingly: **{SiteName}\_ViralVariant\_{Date}.csv**
+    * Name the file accordingly: **{SiteName}\_ViralVariant\_{Date}.zip**
     * You must include at least the following 4 fields. If you send additional fields, please provide a data dictionary (e.g., column definitions) so the N3C Data Enclave team knows how to map the data correctly. 
 
 | Column name  | Description | Example |
