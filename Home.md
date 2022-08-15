@@ -13,20 +13,20 @@ You may implement all phases at once, or implement each phase individually over 
 
 * **Step 1: Create a crosswalk between your local specimen IDs and your site's N3C Patient IDs.** The N3C Patient ID is the person or patient identifier  you send in your regular N3C EHR payloads. For example:
 
-| Local_Specimen_ID  | Site_N3C_Patient_ID | 
-| ------------- | ------------- |
-| 503928499  | 89813356  | 
-| 528539481  | 89813356  |
-| 148537273  | 63058382  | 
+    | Local_Specimen_ID  | Site_N3C_Patient_ID | 
+    | ------------- | ------------- |
+    | 503928499  | 89813356  | 
+    | 528539481  | 89813356  |
+    | 148537273  | 63058382  | 
 
 
-If the local specimen ID is considered PHI at your organization, you may obfuscate it in a repeatable manner and send that instead. In this instance, create and maintain a crosswalk between the original local specimen ID and the obfuscated specimen ID. For example: 
+    If the local specimen ID is considered PHI at your organization, you may obfuscate it in a repeatable manner and send that instead. In this instance, create and maintain a crosswalk between the original local specimen ID and the obfuscated specimen ID. For example: 
 
-| Local_Specimen_ID_Original  | Local_Specimen_ID_Obfuscated | 
-| ------------- | ------------- |
-| 503928499  | 63948485  | 
-| 528539481  | 23593954  |
-| 148537273  | 92385742  |
+    | Local_Specimen_ID_Original  | Local_Specimen_ID_Obfuscated | 
+    | ------------- | ------------- |
+    | 503928499  | 63948485  | 
+    | 528539481  | 23593954  |
+    | 148537273  | 92385742  |
 
 * **Step 2: Send viral variant summary data (zipped) to the N3C Data Enclave.**
     * Place the zip file in the same SFTP directory that you send your regular N3C EHR payload. 
@@ -34,12 +34,12 @@ If the local specimen ID is considered PHI at your organization, you may obfusca
     * Name the file accordingly: **{SiteName}\_ViralVariant\_{Date}.zip**  ``**IMPORTANT**``
     * You must include at least the following 4 fields. If you send additional fields, please provide a data dictionary (e.g., column definitions) so the N3C Data Enclave team knows how to map the data correctly. 
 
-| Column name  | Description | Example |
-| ------------- | ------------- | ------------- |
-| Local_Specimen_ID  | The local ID for the specimen at your organization. If the original local specimen ID is considered PHI, you may send an obfuscated ID. See Step 1 above.  | 503928499  |
-| Site_N3C_Patient_ID  | This is the same person or patient identifier you use for your EHR payloads to N3C  | 89813356  |
-| Specimen_Collection_Date  | The date the specimen was collected (MM/DD/YYYY). Apply the same treatment (i.e., date shifting) to this date as you do to other dates in the N3C EHR payload  | 11/04/2021  |
-| Viral_Variant_Summary  | A free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") **OR** the Pango lineage (e.g., "B.1.1.529")  | B.1.617.2\|21J (Delta)\|USA: Connecticut\|CDCBI-CRSP_2Y5TF7OE6OJLBO74 |
+    | Column name  | Description | Example |
+    | ------------- | ------------- | ------------- |
+    | Local_Specimen_ID  | The local ID for the specimen at your organization. If the original local specimen ID is considered PHI, you may send an obfuscated ID. See Step 1 above.  | 503928499  |
+    | Site_N3C_Patient_ID  | This is the same person or patient identifier you use for your EHR payloads to N3C  | 89813356  |
+    | Specimen_Collection_Date  | The date the specimen was collected (MM/DD/YYYY). Apply the same treatment (i.e., date shifting) to this date as you do to other dates in the N3C EHR payload  | 11/04/2021  |
+    | Viral_Variant_Summary  | A free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") **OR** the Pango lineage (e.g., "B.1.1.529")  | B.1.617.2\|21J (Delta)\|USA: Connecticut\|CDCBI-CRSP_2Y5TF7OE6OJLBO74 |
 
 
 ### Phase 2. Submit sequence data to NCBI
