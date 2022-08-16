@@ -59,22 +59,22 @@ You may implement all phases at once, or implement each phase individually over 
     * **Note**: If you sent an obfuscated Local Specimen ID to the N3C Data Enclave in Phase 1, you should send that same obfuscated Local Specimen ID to the Linkage Honest Broker. In that scenario, use the crosswalk between the original Local Specimen ID and the obfuscated Local Specimen ID (see Phase 1, Step 1) to associate the obfuscated Local Specimen ID with the NCBI Accession ID and N3C Patient ID. 
     * Create a metadata file, saved as a .csv file, for the crosswalk according to the below specifications. Refer to the [Metadata example](https://github.com/National-COVID-Cohort-Collaborative/variants/blob/0143ddc7c0cb3357611ddec737e8f98b17f22b5e/EXAMPLE_N3C_20211215_METADATA.csv) for a sample .csv file. 
 
-Crosswalk example: 
+    Crosswalk example: 
 
-| Local Specimen ID  | Accession ID | N3C Patient ID |
-| ------------- | ------------- | ------------- |
-| 503928499  | U12345  | 89813356  |
+    | Local Specimen ID  | Accession ID | N3C Patient ID |
+    | ------------- | ------------- | ------------- |
+    | 503928499  | U12345  | 89813356  |
 
-Metadata example:
+    Metadata example:
 
-| Column name  | Description | Example |
-| ------------- | ------------- | ------------- |
-| Data_ID  | ID of the data at its origin; **for viral variant metadata submission, use the Accession ID returned by NCBI**  | U12345  |
-| Data_ID_type  | ID type of the data at its origin; **for viral variant metadata submission, use "Accession ID"**  | Accession ID  |
-| Synthetic_ID  | Hashed patient unique identifier; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
-| Synthetic_ID_type  | Type of synthetic hashed ID used; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
-| Data_type  | The type of data associated with the ID; **for viral variant metadata submission, use “Viral variant”**  | Viral variant  |
-| Data_class  | The class of data associated with the data; **for viral variant metadata submission, use “Specimen”**  | Specimen  |
+    | Column name  | Description | Example |
+    | ------------- | ------------- | ------------- |
+    | Data_ID  | ID of the data at its origin; **for viral variant metadata submission, use the Accession ID returned by NCBI**  | U12345  |
+    | Data_ID_type  | ID type of the data at its origin; **for viral variant metadata submission, use "Accession ID"**  | Accession ID  |
+    | Synthetic_ID  | Hashed patient unique identifier; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
+    | Synthetic_ID_type  | Type of synthetic hashed ID used; **for viral variant metadata submission, leave blank**  | N/A – leave blank for viral variant metadata submission  |
+    | Data_type  | The type of data associated with the ID; **for viral variant metadata submission, use “Viral variant”**  | Viral variant  |
+    | Data_class  | The class of data associated with the data; **for viral variant metadata submission, use “Specimen”**  | Specimen  |
 
 * **Step 3. Send crosswalk and metadata files to the Linkage Honest Broker.** 
     * Zip the crosswalk and metadata file together, using the following naming conventions:
